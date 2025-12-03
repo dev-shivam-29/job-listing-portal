@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Listing Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">JobPortal</div>
+            <div class="nav-links">
+                <a href="#" class="btn-login">Login</a>
+                <a href="#" class="btn-register">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h1>Find Your Dream Job</h1>
+            <div class="search-container">
+                <input type="text" placeholder="Job title or keyword">
+                <input type="text" placeholder="Location">
+                <select name="job-type">
+                    <option value="">Select Job Type</option>
+                    <option value="full-time">Full Time</option>
+                    <option value="part-time">Part Time</option>
+                    <option value="remote">Remote</option>
+                </select>
+                <button class="search-btn">Search Jobs</button>
+            </div>
+        </section>
+
+        <section class="job-listings">
+            <h2>Latest Job Listings</h2>
+            <div class="jobs-container">
+                <!-- Job listings will be dynamically populated here -->
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>For Employers</h2>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <h3>Post a Job</h3>
+                    <p>Create detailed job listings and reach qualified candidates.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Manage Applications</h3>
+                    <p>Track and manage candidate applications efficiently.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="contact">
+                <h3>Contact Us</h3>
+                <p>Email: support@amdox.in</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

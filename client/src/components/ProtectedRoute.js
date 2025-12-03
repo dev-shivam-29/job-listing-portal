@@ -1,0 +1,29 @@
+import React from 'react';
+import { Navigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
+
+const ProtectedRoute = ({ children, requiredUserType }) => {
+  const { isAuthenticated, loading, user } = useAuth();
+
+  if (loading) {
+    return <div className="loading">Loading...</div>;
+  }
+
+  if (!isAuthenticated) {
+    return <Navigate to="/login" replace />;
+  }
+
+  if (requiredUserType) {
+    const allowed = Array.isArray(requiredUserType)
+      ? requiredUserType.includes(user?.userType)
+      : user?.userType === requiredUserType;
+    if (!allowed) {
+      return <Navigate to="/dashboard" replace />;
+    }
+  }
+
+  return children;
+};
+
+export default ProtectedRoute;
+
